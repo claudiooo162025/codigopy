@@ -1,0 +1,42 @@
+def converter_moeda():
+
+    print("=== Conversor de Moedas ===")
+
+    print("1 - Dólar para Real")
+
+    print("2 - Real para Dólar")
+
+    
+
+    opcao = input("Escolha a opção (1 ou 2): ")
+
+    
+
+    if opcao == "1":
+
+        valor = float(input("Digite o valor em Dólares: U$ "))
+
+        cotacao = float(input("Digite a cotação atual do Dólar em Reais: R$ "))
+
+        convertido = valor * cotacao
+
+        print(f"\nU$ {valor:.2f} equivale a R$ {convertido:.2f}")
+
+        
+
+    elif opcao == "2":
+
+        valor = float(input("Digite o valor em Reais: R$ "))
+
+        cotacao = float(input("Digite a cotação atual do Dólar em Reais: R$ "))
+
+        convertido = valor / cotacao
+
+        print(f"\nR$ {valor:.2f} equivale a U$ {convertido:.2f}")
+
+        
+
+    else:
+
+        print("Opção inválida. Tente novamente.")
+converter_moeda()
